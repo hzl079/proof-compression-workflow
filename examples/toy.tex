@@ -1,0 +1,29 @@
+\documentclass{article}
+\usepackage{amsthm}
+\newtheorem{lemma}{Lemma}
+\begin{document}
+\section{An elementary identity}
+
+\begin{lemma}\label{lem:sum}
+For every nonnegative integer \(n\),
+\[
+ \sum_{k=1}^{n}(2k-1)=n^2.
+\]
+\end{lemma}
+
+\begin{proof}
+The empty sum equals zero.
+Suppose the identity holds at \(n\).
+The sum at \(n+1\) adds \(2n+1\).
+By the induction hypothesis it therefore equals
+\[
+ n^2+2n+1=(n+1)^2.
+\]
+Induction proves the assertion.
+\end{proof}
+
+\section{An application}
+
+By Lemma~\ref{lem:sum}, the first three odd numbers sum to nine.
+For the first four odd numbers, the lemma gives sixteen.
+\end{document}

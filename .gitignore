@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.current-round
+/main.tex
+/papers/
+/批次-*/
+/大段批次-*/
